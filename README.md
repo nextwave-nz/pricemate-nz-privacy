@@ -1,0 +1,1 @@
+# pricemate-nz-privacy
